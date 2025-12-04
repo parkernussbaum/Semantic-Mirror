@@ -1,0 +1,8 @@
+{
+  "name": "The Semantic Mirror",
+  "description": "A generative typography mirror that rewrites your reality using Gemini Vision and Web Audio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
